@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blue4k-iptv.soboh-3103.workers.dev/sitemap.xml
